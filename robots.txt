@@ -1,0 +1,10 @@
+# Robots.txt for Horus Kemet AI
+
+User-agent: *
+Allow: /
+
+# Sitemap location
+Sitemap: https://yourdomain.com/sitemap.xml
+
+# Disallow crawling of API endpoints if any
+Disallow: /api/

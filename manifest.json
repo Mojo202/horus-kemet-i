@@ -1,0 +1,25 @@
+{
+    "name": "Horus Kemet AI - Content Creation Engine",
+    "short_name": "Horus AI",
+    "description": "أداة متقدمة مدعومة بالذكاء الاصطناعي لإنشاء مقالات محسنة لتحسين محركات البحث من البيانات الأولية",
+    "start_url": "/",
+    "display": "standalone",
+    "background_color": "#1f2937",
+    "theme_color": "#22d3ee",
+    "orientation": "portrait-primary",
+    "icons": [
+        {
+            "src": "/vite.svg",
+            "sizes": "any",
+            "type": "image/svg+xml",
+            "purpose": "any maskable"
+        }
+    ],
+    "categories": [
+        "productivity",
+        "utilities",
+        "business"
+    ],
+    "lang": "ar",
+    "dir": "rtl"
+}

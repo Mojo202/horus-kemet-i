@@ -1,0 +1,25 @@
+# Security Headers
+/*
+  # Security Headers
+  X-Frame-Options: DENY
+  X-Content-Type-Options: nosniff
+  X-XSS-Protection: 1; mode=block
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: geolocation=(), microphone=(), camera=()
+  
+  # Cache Control for Assets
+  Cache-Control: public, max-age=31536000, immutable
+
+# Cache Control for HTML
+/*.html
+  Cache-Control: public, max-age=0, must-revalidate
+
+# Cache Control for CSS and JS
+/assets/*
+  Cache-Control: public, max-age=31536000, immutable
+
+/chunks/*
+  Cache-Control: public, max-age=31536000, immutable
+
+/entries/*
+  Cache-Control: public, max-age=31536000, immutable
